@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">Nexus</span>
+            </div>
+            <div class="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                <span class="theme-icon">🌙</span>
+            </button>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Home/Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">🚀 Innovation Since 2014</div>
+            <h1 class="hero-title">
+                <span class="typing-text" id="typingText"></span>
+                <span class="cursor">|</span>
+            </h1>
+            <p class="hero-tagline">Transforming Ideas Into Digital Excellence</p>
+            <p class="hero-description">We craft cutting-edge solutions that propel businesses forward. From concept to deployment, we're your innovation partners.</p>
+            <div class="hero-cta">
+                <a href="#contact" class="cta-button primary">Start Your Project</a>
+                <a href="#projects" class="cta-button secondary">View Our Work</a>
+            </div>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <span class="stat-number" data-target="500">0</span>+
+                    <span class="stat-label">Clients</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="stat-number" data-target="1000">0</span>+
+                    <span class="stat-label">Projects</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="stat-number" data-target="98">0</span>%
+                    <span class="stat-label">Satisfaction</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Us</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Our Story</h3>
+                    <p>With years of experience in the industry, we have established ourselves as a trusted partner for businesses seeking innovative solutions. Our team of experts is dedicated to delivering exceptional results that exceed expectations.</p>
+                    <p>We believe in building long-term relationships with our clients, understanding their unique needs, and providing tailored solutions that drive success.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+                        <div class="stat-icon">👥</div>
+                        <h3 class="counter" data-target="500">0</h3>
+                        <p>Happy Clients</p>
+                    </div>
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                        <div class="stat-icon">🎯</div>
+                        <h3 class="counter" data-target="1000">0</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                        <div class="stat-icon">⭐</div>
+                        <h3 class="counter" data-target="10">0</h3>
+                        <p>Years Experience</p>
+                    </div>
+                </div>
+                <div class="about-features">
+                    <div class="feature-item">
+                        <div class="feature-icon">🎨</div>
+                        <h4>Creative Design</h4>
+                        <p>Unique visual identities that stand out</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">⚡</div>
+                        <h4>Fast Delivery</h4>
+                        <p>Agile development with quick turnaround</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🔒</div>
+                        <h4>Secure Solutions</h4>
+                        <p>Enterprise-grade security standards</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <p class="section-subtitle">Comprehensive solutions tailored to your business needs</p>
+            <div class="services-tabs">
+                <button class="tab-btn active" data-tab="all">All Services</button>
+                <button class="tab-btn" data-tab="design">Design</button>
+                <button class="tab-btn" data-tab="development">Development</button>
+                <button class="tab-btn" data-tab="marketing">Marketing</button>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-category="development">
+                    <div class="service-icon">💼</div>
+                    <h3>Business Consulting</h3>
+                    <p>Strategic guidance to help your business grow and achieve its goals with expert advice and proven methodologies.</p>
+                    <button class="service-expand">Learn More <span>→</span></button>
+                    <div class="service-details">
+                        <ul>
+                            <li>Market analysis & research</li>
+                            <li>Strategic planning sessions</li>
+                            <li>Process optimization</li>
+                            <li>Growth strategy development</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="service-card" data-category="design">
+                    <div class="service-icon">🎨</div>
+                    <h3>Brand Design</h3>
+                    <p>Create a compelling brand identity that resonates with your audience and sets you apart from competitors.</p>
+                    <button class="service-expand">Learn More <span>→</span></button>
+                    <div class="service-details">
+                        <ul>
+                            <li>Logo & identity design</li>
+                            <li>Brand guidelines</li>
+                            <li>Visual storytelling</li>
+                            <li>Rebranding services</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="service-card" data-category="development">
+                    <div class="service-icon">💻</div>
+                    <h3>Web Development</h3>
+                    <p>Modern, responsive websites that provide exceptional user experiences and drive conversions.</p>
+                    <button class="service-expand">Learn More <span>→</span></button>
+                    <div class="service-details">
+                        <ul>
+                            <li>Custom web applications</li>
+                            <li>E-commerce solutions</li>
+                            <li>CMS integration</li>
+                            <li>Performance optimization</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="service-card" data-category="development">
+                    <div class="service-icon">📱</div>
+                    <h3>Mobile Apps</h3>
+                    <p>Native and cross-platform mobile applications that engage users and enhance your business reach.</p>
+                    <button class="service-expand">Learn More <span>→</span></button>
+                    <div class="service-details">
+                        <ul>
+                            <li>iOS & Android development</li>
+                            <li>React Native apps</li>
+                            <li>App store optimization</li>
+                            <li>Maintenance & updates</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="service-card" data-category="marketing">
+                    <div class="service-icon">📊</div>
+                    <h3>Digital Marketing</h3>
+                    <p>Data-driven marketing strategies that increase visibility, engagement, and ROI for your business.</p>
+                    <button class="service-expand">Learn More <span>→</span></button>
+                    <div class="service-details">
+                        <ul>
+                            <li>SEO & content strategy</li>
+                            <li>Social media management</li>
+                            <li>PPC advertising</li>
+                            <li>Analytics & reporting</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="service-card" data-category="development">
+                    <div class="service-icon">🔒</div>
+                    <h3>IT Solutions</h3>
+                    <p>Secure and scalable technology solutions that streamline operations and protect your business data.</p>
+                    <button class="service-expand">Learn More <span>→</span></button>
+                    <div class="service-details">
+                        <ul>
+                            <li>Cloud infrastructure</li>
+                            <li>Security audits</li>
+                            <li>System integration</li>
+                            <li>24/7 support</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>Our Projects</h2>
+            <p class="section-subtitle">Showcasing our successful collaborations and achievements</p>
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="mobile">Mobile</button>
+                <button class="filter-btn" data-filter="branding">Branding</button>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <button class="project-view-btn" data-project="1">View Details</button>
+                        </div>
+                        <div class="project-number">01</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>E-Commerce Platform</h3>
+                        <p>Complete online store solution with payment integration and inventory management.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">Web Development</span>
+                            <span class="project-tag">E-Commerce</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="mobile">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <button class="project-view-btn" data-project="2">View Details</button>
+                        </div>
+                        <div class="project-number">02</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Mobile Banking App</h3>
+                        <p>Secure mobile application for banking services with biometric authentication.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">Mobile App</span>
+                            <span class="project-tag">FinTech</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <button class="project-view-btn" data-project="3">View Details</button>
+                        </div>
+                        <div class="project-number">03</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Corporate Website</h3>
+                        <p>Modern corporate website with CMS integration and multilingual support.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">Web Design</span>
+                            <span class="project-tag">CMS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="branding">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <button class="project-view-btn" data-project="4">View Details</button>
+                        </div>
+                        <div class="project-number">04</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Brand Identity</h3>
+                        <p>Complete brand redesign including logo, color scheme, and marketing materials.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">Branding</span>
+                            <span class="project-tag">Design</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <button class="project-view-btn" data-project="5">View Details</button>
+                        </div>
+                        <div class="project-number">05</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Cloud Migration</h3>
+                        <p>Seamless migration of enterprise systems to cloud infrastructure.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">IT Solutions</span>
+                            <span class="project-tag">Cloud</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="mobile">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <button class="project-view-btn" data-project="6">View Details</button>
+                        </div>
+                        <div class="project-number">06</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Fitness App</h3>
+                        <p>Comprehensive fitness tracking app with social features and workout plans.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">Mobile App</span>
+                            <span class="project-tag">Health</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Modal -->
+    <div class="project-modal" id="projectModal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-body" id="modalBody">
+                <!-- Dynamic content -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2>What Our Clients Say</h2>
+            <p class="section-subtitle">Real feedback from businesses we've helped grow</p>
+            <div class="testimonials-slider">
+                <div class="testimonial-card active">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">"</div>
+                        <p>Nexus transformed our online presence completely. Their team's expertise and attention to detail exceeded all our expectations. We've seen a 250% increase in online engagement!</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">SM</div>
+                            <div class="author-info">
+                                <h4>Sarah Mitchell</h4>
+                                <p>CEO, TechStart Inc.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">"</div>
+                        <p>The mobile app they developed for us is flawless. It's intuitive, fast, and our users love it. The development process was smooth and communication was excellent throughout.</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">JD</div>
+                            <div class="author-info">
+                                <h4>James Davis</h4>
+                                <p>Founder, FitLife App</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">"</div>
+                        <p>Working with Nexus was a game-changer. Their strategic consulting helped us identify new opportunities and streamline our operations. Highly recommend their services!</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">EW</div>
+                            <div class="author-info">
+                                <h4>Emily Watson</h4>
+                                <p>Director, Global Solutions</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p class="section-subtitle">We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>📍 Address</h3>
+                        <p>123 Business Street<br>City, State 12345<br>United States</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>📞 Phone</h3>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>✉️ Email</h3>
+                        <p>info@yourcompany.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>🕒 Business Hours</h3>
+                        <p>Monday - Friday: 9:00 AM - 6:00 PM<br>Saturday: 10:00 AM - 4:00 PM</p>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="newsletter" name="newsletter">
+                        <label for="newsletter">Subscribe to our newsletter for updates</label>
+                    </div>
+                    <button type="submit" class="submit-button">
+                        <span class="btn-text">Send Message</span>
+                        <span class="btn-loader"></span>
+                    </button>
+                    <div class="form-success" id="formSuccess">
+                        <div class="success-icon">✓</div>
+                        <p>Thank you! Your message has been sent successfully.</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="foot">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>⚡ Nexus</h3>
+                    <p>Delivering excellence in business solutions since 2014.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Business Consulting</a></li>
+                        <li><a href="#services">Web Development</a></li>
+                        <li><a href="#services">Digital Marketing</a></li>
+                        <li><a href="#services">IT Solutions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#">LinkedIn</a>
+                        <a href="#">Twitter</a>
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Nexus. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
